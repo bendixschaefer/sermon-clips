@@ -1,0 +1,23 @@
+# sermons, music and results never go online
+sermons/
+videos/*
+music/*
+!videos/.gitkeep
+!music/.gitkeep
+Finished/
+*.mp4
+*.mov
+*.MOV
+*.mp3
+*.wav
+.env
+# personal notes
+CLAUDE.md
+PLAN.md
+test-notes.md
+checks/
+my-names.txt
+.claude/skills/sermon-clips/taste.md
+.claude/settings.local.json
+__pycache__/
+.DS_Store
